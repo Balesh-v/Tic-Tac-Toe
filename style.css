@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #d5faf7;
+    text-align: center;
+    
+}
+
+h1{
+    font-size: 5vmin;
+    margin: 2rem 0;
+}
+
+.meg-container{
+    position: relative;
+}
+
+.container{
+    height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* border: 1px solid black; */
+}
+
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 10px;
+    border: none;
+    font-size:8vmin ;
+    background-color: rgba(23, 179, 23, 0.808);
+    color:  black;
+}
+
+#btn{
+    padding: 1rem;
+    background: #FFFAF7;
+    /* border: 1px solid black; */
+    border-radius: 1rem;
+    background-color: black;
+    color: white;
+    border: none;
+    /* margin: 70px 0px 0px 0px; */
+}
+
+#new-btn{
+    padding: 0.6rem;
+    background: #000000;
+    /* border: 1px solid black; */
+    border-radius: 1rem;
+    position: absolute;
+    /* bottom: -90px; */
+    top: -17px;
+    left:760px;
+    color: white;
+
+
+
+}
+
+#meg{
+   font-size: 1.8em;
+   position: absolute;
+   left: 560px;
+   top: -20px;
+}
+
+.hide{
+    display: none;
+}
+
+
+/* for responsibe */
+
+@media only screen and (max-width: 480px) {
+    body {
+      background-color: rgb(203, 233, 203);
+    }
+
+    h1{
+        font-size: 5vmin;
+        display: inline-block;
+    }
+    #meg{
+        font-size: 1.3em;
+        position: absolute;
+        left: 150px;
+        top: -10px;
+        text-align: center;
+     }
+     #new-btn{
+        padding: 1rem;
+        background: #000000;
+        border: 1px solid black;
+        border-radius: 1rem;
+        position: absolute;
+        /* bottom: -90px; */
+        top: 370px;
+        left:145px;
+        color: white;
+    }
+    .game{
+        height: 60vmin;
+        width: 60vmin;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 1.5vmin;
+        /* border: 1px solid black; */
+        margin: -220px 0px 0px 0px;
+    }
+    #btn{
+        padding: 1rem;
+        background: #FFFAF7;
+        /* border: 1px solid black; */
+        border-radius: 1rem;
+        background-color: black;
+        color: white;
+        margin: 60px 0px 0px 0px;
+    }
+  }
